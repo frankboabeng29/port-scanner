@@ -128,6 +128,6 @@ resource-constrained environments.
 
 ## Author
 
-**Rhema** — IT Manager, Axim Government Hospital | PhD applicant
-Ghana's Western Region | University of Wyoming
-[github.com/your-username](https://github.com/your-username)
+**Frank Boabeng** — IT Manager, Axim Government Hospital | PhD applicant
+Ghana's Western Region |
+[github.com/your-frankboabeng29](https://github.com/frankboabeng29)
